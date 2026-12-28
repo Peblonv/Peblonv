@@ -67,7 +67,7 @@ A little game about a ball that have to go up and achive points.
 
 [PlayStore link](https://play.google.com/store/apps/details?id=com.MeshWaveStudios)
 
-<img src="JumpIt" width="500">
+<img src="JumpIt.png" width="500">
 
 --
 
