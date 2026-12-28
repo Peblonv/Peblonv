@@ -20,9 +20,9 @@ This is a game about a girl who arrives at a comfortable new house, but there is
 - Implementation of game mechanics.
 - UI development.
 
-Repository link)
+[(Repository link)](https://github.com/DonLimpio1409/PROYECTO1)
 
-Itch.io link)
+[[Itch.io link)](https://itorgardev.itch.io/gato-encerrado)
 
 <img src="GatoEncerrado.png" width="500">
 
@@ -45,9 +45,9 @@ Certification link)
 - Project Lead.
 - Implementation of game mechanics.
 
-Repository link)
+[Repository link)](https://github.com/DonLimpio1409/PROYECTO2)
 
-Itch.io link)
+[Itch.io link)](https://meshwavestudios.itch.io/harvest-hero)
 
 <img src="HarvesHero.png" width="500">
 
@@ -65,7 +65,7 @@ A small game about a ball that has to climb upwards and score points.
 **My work:**
 - Entire project development.
 
-Play Store link)
+[Play Store link)](https://play.google.com/store/apps/details?id=com.MeshWaveStudios&utm_source=emea_Med)
 
 <img src="JumpIt.png" width="500">
 
@@ -73,4 +73,4 @@ Play Store link)
 
 ## Contact
 
-📧 Email: penovapa@gmail.com
+ Email: penovapa@gmail.com
