@@ -24,7 +24,7 @@ This is a game about a girl that arrive to a confortable new house but there is 
 
 [Itch.io link](https://itorgardev.itch.io/gato-encerrado)
 
-GatoEncerrado.png
+<img src="GatoEncerrado.png" width="500">
 
 ---
 
@@ -49,7 +49,7 @@ This game was Made in colaboration with the organization ARANSBURG that promove 
 
 [Itch.io link](https://meshwavestudios.itch.io/harvest-hero)
 
-HarvestHero.png
+<img src="HarvesHero.png" width="500">
 
 --
 
@@ -67,7 +67,7 @@ A little game about a ball that have to go up and achive points.
 
 [PlayStore link](https://play.google.com/store/apps/details?id=com.MeshWaveStudios)
 
-JumpIt.png
+<img src="JumpIt" width="500">
 
 --
 
