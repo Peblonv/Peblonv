@@ -24,6 +24,8 @@ This is a game about a girl that arrive to a confortable new house but there is 
 
 [Itch.io link](https://itorgardev.itch.io/gato-encerrado)
 
+GatoEncerrado.png
+
 ---
 
 ## Project 2 - Harvest Hero
@@ -47,7 +49,9 @@ This game was Made in colaboration with the organization ARANSBURG that promove 
 
 [Itch.io link](https://meshwavestudios.itch.io/harvest-hero)
 
+HarvestHero.png
 
+--
 
 ## Proyecto 2 - Nombre del videojuego
 
@@ -62,6 +66,10 @@ A little game about a ball that have to go up and achive points.
 - All project
 
 [PlayStore link](https://play.google.com/store/apps/details?id=com.MeshWaveStudios)
+
+JumpIt.png
+
+--
 
 ## Gmail Contact
 penovapa@gmail.com
