@@ -1,28 +1,28 @@
-# Dev Portfolio
+# Game Developer Portfolio
 
 I am a video game programmer specializing in
 Unity and C#.
 
 In this repository, I have collected the projects
-that I developed during my formation.
+that I developed during my studies.
 
 ## Project 1 - Gato Encerrado
 
 **Engine:** Unity
 
-**Laguage:** C#
+**Language:** C#
 
 **Description:**
-This is a game about a girl that arrive to a confortable new house but there is something in one neighbor that is strange...
+This is a game about a girl who arrives at a comfortable new house, but there is something strange about one of her neighbors...
 
 **My work:**
-- Project lead Manager.
-- Implementation of mechanics.
-- Interface development.
+- Project Lead.
+- Implementation of game mechanics.
+- UI development.
 
-[Repository link](https://github.com/DonLimpio1409/PROYECTO1)
+Repository link)
 
-[Itch.io link](https://itorgardev.itch.io/gato-encerrado)
+Itch.io link)
 
 <img src="GatoEncerrado.png" width="500">
 
@@ -32,44 +32,45 @@ This is a game about a girl that arrive to a confortable new house but there is 
 
 **Engine:** Unity
 
-**Laguage:** C#
+**Language:** C#
 
 **Description:**
-You are Zan, a little carrot that must fight with wicked vegetables who want to eat you.
+You are Zan, a little carrot who must fight against wicked vegetables that want to eat you.
 
-This game was Made in colaboration with the organization ARANSBURG that promove the adabtation to deaf persons.
+This game was developed in collaboration with ARANSBURG, an organization that promotes accessibility for deaf people.
 
-[Certification link](Certificate_General_APS_DEC2025_PPN.pdf)
+Certification link)
 
 **My work:**
-- Project lead Manager.
-- Implementation of mechanics.
+- Project Lead.
+- Implementation of game mechanics.
 
-[Repository link](https://github.com/DonLimpio1409/PROYECTO2)
+Repository link)
 
-[Itch.io link](https://meshwavestudios.itch.io/harvest-hero)
+Itch.io link)
 
 <img src="HarvesHero.png" width="500">
 
---
+---
 
-## Proyecto 2 - Nombre del videojuego
+## Project 3 - Jump It
 
 **Engine:** Unity
 
-**Laguage:** C#
+**Language:** C#
 
 **Description:**
-A little game about a ball that have to go up and achive points.
+A small game about a ball that has to climb upwards and score points.
 
 **My work:**
-- All project
+- Entire project development.
 
-[PlayStore link](https://play.google.com/store/apps/details?id=com.MeshWaveStudios)
+Play Store link)
 
 <img src="JumpIt.png" width="500">
 
---
+---
 
-## Gmail Contact
-penovapa@gmail.com
+## Contact
+
+📧 Email: penovapa@gmail.com
