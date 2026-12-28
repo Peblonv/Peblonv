@@ -4,7 +4,7 @@ I am a video game programmer specializing in
 Unity and C#.
 
 In this repository, I have collected the projects
-that I developed during my studies.
+that I developed.
 
 ## Project 1 - Gato Encerrado
 
