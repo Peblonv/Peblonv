@@ -36,7 +36,7 @@ You are Zan, a little carrot that must fight with wicked vegetables who want to 
 
 This game was Made in colaboration with the organization ARANSBURG that promove the adabtation to deaf persons.
 
-[Certification link]()
+[Certification link](Certificate_General_APS_DEC2025_PPN.pdf)
 
 **My work:**
 - Project lead Manager.
