@@ -44,7 +44,10 @@ This game was Made in colaboration with the organization ARANSBURG that promove 
 - Implementation of mechanics.
 
 [Repository link](https://github.com/DonLimpio1409/PROYECTO2)
+
 [Itch.io link](https://meshwavestudios.itch.io/harvest-hero)
+
+
 
 ## Proyecto 2 - Nombre del videojuego
 
