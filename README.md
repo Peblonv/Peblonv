@@ -6,6 +6,8 @@ Unity and C#.
 In this repository, I have collected the projects
 that I developed.
 
+I developed all this projects in my university account(DonLimpio1409), thats why I dont have any activity in this.
+
 ## Project 1 - Gato Encerrado
 
 **Engine:** Unity
